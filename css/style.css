@@ -3,7 +3,8 @@ html, body{
     min-height: 100%;
 }
 body {
-    background-color: whitesmoke;
+    background-color: aliceblue;
+    background-image: linear-gradient(to bottom, lightblue,whitesmoke);
     background-size: cover;
     background-position: center;
     background-attachment: fixed;
@@ -29,7 +30,7 @@ body {
 
     grid-template-areas: 
     'he he he'
-    'nv nv nv'
+    'he he he'
     'se se se'
     'se2 se2 se2'
     'ft ft ft';
@@ -59,7 +60,6 @@ nav{
     height: 100%;
     width: 100%;
     display: flex;
-    background-color:aquamarine;
     justify-content: space-around;
     flex-direction: row;
     border-radius: 20px;
@@ -71,7 +71,7 @@ nav{
 .sectionchild5{
     width: 30%;
     height: 90%;
-    background-color:green;
+    background-color:blue;
     border-radius: 20px;
     flex-grow: 1;
     order: 1;
@@ -101,11 +101,9 @@ nav{
 
 .sectionparent{
     grid-area: se2;
-
     height: 100%;
     width: 100%;
     display: flex;
-    background-color:whitesmoke;
     justify-content: space-around;
     flex-direction: row;
     border-radius: 20px;
@@ -116,14 +114,29 @@ nav{
 .sectionchild1{
     width: 10px;
     height: 100%;
-    background-color:green;
+    background-color:blue;
     border-radius: 20px;
     flex-grow: 1;
     order: 1;
+    display: flex;
+    align-items: flex-end;
     margin: 20px;
-    background-image:url(/img/anteckningblock.jpg);
+    background-image:url(/img/anteckningsblockny.avif);
     background-size: 100% 100%  ;
     background-repeat: no-repeat;
+    overflow: hidden;
+
+}
+
+.sectionchildchild1{
+    width: 100%;
+    height: 15%;
+    background-color: aqua;
+    opacity: 70%;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 
@@ -136,10 +149,25 @@ nav{
     flex-grow: 1;
     order: 2;
     margin: 20px;
-    background-image:url(/img/häftapparat.jpg);
+    background-image:url(/img/pyssel.jpeg);
     background-size: 100% 100%  ;
     background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
 }
+
+.sectionchildchild2{
+    width: 100%;
+    height: 15%;
+    background-color: aqua;
+    opacity: 70%;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 .sectionchild3{
     width: 10px;
     height: 100%;
@@ -149,10 +177,27 @@ nav{
     flex-grow: 1;
     order: 3;
     margin: 20px;
-    background-image:url(/img/pennor.jpg);
+    background-image:url(/img/pennor.webp);
     background-size: 100% 100%  ;
     background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
 }
+
+.sectionchildchild3{
+    width: 100%;
+    height: 15%;
+    background-color: aqua;
+    opacity: 70%;
+    order: 1;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
 .sectionchild4{
     width: 10px;
     height: 100%;
@@ -162,9 +207,24 @@ nav{
     flex-grow: 1;
     order: 4;
     margin: 20px;
-    background-image:url(/img/printer.jpg);
+    background-image:url(/img/sticker.png);
     background-size: 100% 100%  ;
     background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+}
+
+.sectionchildchild4{
+    width: 100%;
+    height: 15%;
+    background-color: aqua;
+    opacity: 70%;
+    order: 1;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 footer{
@@ -174,4 +234,9 @@ footer{
     flex-direction: row;
     justify-content: center;
     border-radius: 20px;
+}
+
+.h3coolare{
+    size: 10%;
+    font-weight: bold;
 }
